@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Report a safety problem privately
+    url: https://github.com/BuddhikaSandaruwan/SafeClean/security/advisories/new
+    about: SafeClean removed, or offered to remove, something it shouldn't.
+  - name: Help and FAQ
+    url: https://buddhikasandaruwan.github.io/safeclean/support/
+    about: Installing, permissions, undoing a cleanup and more.

@@ -1,0 +1,32 @@
+SafeClean: how to install
+
+1. Drag SafeClean onto the Applications folder in this window.
+
+2. Open SafeClean from Applications.
+
+   Copied from a USB drive or an external disk? Then it just opens: there is no warning.
+
+   Downloaded it (AirDrop, Messages, WhatsApp, email, Google Drive…)? Then macOS warns the
+   first time, because SafeClean isn't from the App Store or an identified developer.
+   You only need to do this once:
+
+   macOS 15 Sequoia or later:
+     a. Double-click SafeClean in Applications. When the warning appears, click Done.
+     b. Open System Settings › Privacy & Security and scroll down.
+     c. Next to "SafeClean was blocked…", click Open Anyway, then confirm.
+
+   macOS 14 Sonoma:
+     Right-click (or Control-click) SafeClean in Applications, choose Open,
+     then click Open in the warning.
+
+   Or, in Terminal:
+     xattr -dr com.apple.quarantine /Applications/SafeClean.app
+
+Needs macOS 14 Sonoma or later. Works on Apple Silicon and Intel Macs.
+
+What SafeClean does
+- Scanning only reads your disk. Nothing is removed until you review the list and confirm.
+- Every item explains what it is and what removing it affects.
+- By default items go to the Trash, so you can put them back.
+- "What's Using Space" shows every part of the disk, biggest first. It never deletes anything.
+- Every removal is written to a history file (Cleanup › Open Cleanup History).

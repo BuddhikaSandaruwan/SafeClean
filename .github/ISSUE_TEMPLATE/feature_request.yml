@@ -1,0 +1,16 @@
+name: Feature request
+description: Suggest something SafeClean could do.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What would you like SafeClean to do?
+      description: Describe the problem it would solve for you.
+    validations:
+      required: true
+  - type: textarea
+    id: where
+    attributes:
+      label: Where are the files?
+      description: For a new kind of clutter to clean, tell us where it's stored and what creates it, if you know.
