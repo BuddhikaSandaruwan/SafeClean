@@ -1,0 +1,30 @@
+# Dependabot keeps SafeClean's dependencies up to date.
+# https://docs.github.com/code-security/dependabot/working-with-dependabot/dependabot-options-reference
+#
+# Each update arrives as a pull request on a dependabot/… branch. It must pass the
+# Build and test check like any other change, and is squash-merged by a maintainer.
+version: 2
+updates:
+  # The actions used by .github/workflows (for example actions/checkout).
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+    commit-message:
+      prefix: "chore"
+      include: "scope"
+    groups:
+      github-actions:
+        patterns: ["*"]
+
+  # Swift packages in Package.swift. SafeClean has none today, so this only
+  # matters if a package is added later.
+  - package-ecosystem: "swift"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+    commit-message:
+      prefix: "chore"
+      include: "scope"
