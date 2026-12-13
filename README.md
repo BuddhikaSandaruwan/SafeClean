@@ -3,6 +3,7 @@
 [![Build and test](https://github.com/BuddhikaSandaruwan/SafeClean/actions/workflows/ci.yml/badge.svg)](https://github.com/BuddhikaSandaruwan/SafeClean/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 ![macOS 14 or later](https://img.shields.io/badge/macOS-14%2B-black.svg)
+[![Buy me a coffee](https://img.shields.io/badge/Buy%20me%20a%20coffee-safeclean-FFDD00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/safeclean)
 
 A free, open-source Mac app that finds files you can remove to free disk space, and before anything
 is removed, it tells you **what each item is** and **what will happen** if you remove it.
@@ -173,6 +174,12 @@ scripts/                 build-app.sh, make-dmg.sh, signing.sh, make-icon.sh
 Bug reports, ideas and pull requests are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md) first:
 anything that removes files has extra rules. Report safety problems privately, as described in
 [SECURITY.md](SECURITY.md).
+
+## Support SafeClean
+
+SafeClean is free. If it helps you and you'd like to say thanks, you can
+[buy me a coffee](https://buymeacoffee.com/safeclean). Starring the repository, telling a friend and
+reporting bugs help too.
 
 ## License
 
