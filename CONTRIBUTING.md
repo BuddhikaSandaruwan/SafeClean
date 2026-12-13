@@ -48,6 +48,8 @@ SafeClean uses [GitHub flow](https://docs.github.com/get-started/using-github/gi
   - `fix/<name>` for a bug fix
   - `docs/<name>` for documentation only
   - `chore/<name>` for build scripts, CI and housekeeping
+  - `dependabot/…` branches are opened by [Dependabot](.github/dependabot.yml) each week to update
+    GitHub Actions and Swift packages. They go through the same checks as everything else.
 - **Pull requests are squash-merged**, so each one becomes a single commit on `main`, and the branch
   is deleted afterwards. Use a pull request title that says what changed: it becomes the commit title.
 - **Releases are tags on `main`** named `vMAJOR.MINOR` or `vMAJOR.MINOR.PATCH`, for example `v1.0`,
